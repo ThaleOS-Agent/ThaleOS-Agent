@@ -8,13 +8,13 @@ pydantic-settings==2.1.0
 
 # WebSocket Support
 websockets==12.0
-python-socketio==5.11.0
+python-socketio==5.14.0
 
 # AI/ML Libraries
 openai==1.10.0
 anthropic==0.18.0
-transformers==4.37.0
-torch==2.2.0
+transformers==5.0.0rc3
+torch==2.12.1
 numpy==1.26.3
 pandas==2.2.0
 
@@ -33,17 +33,17 @@ markdown==3.5.2
 
 # HTTP & API
 httpx==0.26.0
-requests==2.31.0
-aiohttp==3.9.1
+requests==2.33.0
+aiohttp==3.14.1
 
 # Data Validation & Serialization
-marshmallow==3.20.2
+marshmallow==3.26.2
 jsonschema==4.21.0
 
 # Authentication & Security
-python-jose[cryptography]==3.3.0
+python-jose[cryptography]==3.4.0
 passlib[bcrypt]==1.7.4
-python-multipart==0.0.6
+python-multipart==0.0.31
 
 # Scheduling & Background Tasks
 celery==5.3.6
@@ -54,7 +54,7 @@ python-json-logger==2.0.7
 prometheus-client==0.19.0
 
 # Utilities
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 pyyaml==6.0.1
 dateutil==2.8.2
 pytz==2023.3
